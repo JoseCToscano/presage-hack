@@ -5,7 +5,7 @@ with the [Presage SmartSpectra SDK](https://github.com/Presage-Security/SmartSpe
 real time. It only goes still in the short pause after you breathe out, the natural respiratory pause. You fire
 whenever you like; your breathing decides whether the shot lands, against a race clock and then a thunderstorm.
 
-Built for the DEV.to Presage SmartSpectra SDK Challenge, Round Two.
+Built for the DEV.to Presage SmartSpectra SDK Challenge, Round Two. Demo video: https://youtu.be/ug2F7ptmbrw
 
 ## Try it in two minutes (no camera, no API key)
 ```bash
@@ -56,10 +56,10 @@ Same recorded breathing, two bots. Run `cd app && npm run bots` to reproduce it 
 
 | Bot | Race time | Plates |
 |---|---|---|
-| Fires only when the scope is steady | 0:40.0 | 15 of 15 |
+| Fires only in the pause | about 0:40 | 15 of 15 |
 | Fires every 1.6 s regardless | 2:11.5 | 4 of 15 |
 
-The random bot's numbers vary a little from run to run. `npm test` also checks the hit rates on the same recording:
+Times vary by a second or two from run to run. `npm test` also checks the hit rates on the same recording:
 shots in the pause hit at least 85% of the time, mid-breath shots at most 40%.
 
 Live on my webcam (the race in the demo video): shots fired in the pause hit 6 of 6; shots fired mid-breath hit 3
