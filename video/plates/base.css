@@ -1,0 +1,8 @@
+* { box-sizing: border-box; margin: 0; }
+html, body { width: 1920px; height: 1080px; background: #0c0d0c; color: #ecebe6; font-family: "Helvetica Neue", Helvetica, sans-serif; overflow: hidden; }
+.bg { position: absolute; inset: 0; background: url(terrain.jpg) center / cover; opacity: .55; }
+.scrim { position: absolute; inset: 0; background: radial-gradient(ellipse at 30% 50%, rgba(10,11,10,.35), rgba(10,11,10,.9) 75%); }
+.wrap { position: absolute; left: 160px; right: 160px; top: 0; bottom: 0; display: flex; flex-direction: column; justify-content: center; gap: 28px; }
+.k { font-size: 30px; color: #b0afa7; }
+.acc { color: #ff8a3d; }
+.mark { width: 64px; height: 64px; }

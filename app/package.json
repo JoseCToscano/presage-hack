@@ -1,0 +1,21 @@
+{
+  "name": "long-quiet",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Long-range steel shooting where your live breathing steadies the scope (Presage SmartSpectra).",
+  "main": "main.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test test/*.test.mjs",
+    "demo": "REPLAY=demo/breathing-sample.jsonl electron .",
+    "bots": "node scripts/bots.mjs"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@smartspectra/node-sdk": "^3.5.0"
+  },
+  "devDependencies": {
+    "electron": "^43.9.2"
+  }
+}
